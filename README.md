@@ -106,33 +106,6 @@ energy-demand-forecasting/
 
 *Note: The structure above represents the main project files. Additional datasets, model files, and evaluation outputs may also be present.*
 
-## Installation and Setup
-
-**1. Clone the repository**
-
-```bash
-git clone <your-repository-url>
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd energy-demand-forecasting
-```
-
-**3. Install the required libraries**
-
-```bash
-pip install -r requirements.txt
-```
-
-**4. Run the Streamlit application**
-
-```bash
-streamlit run app/streamlit_app.py
-```
-
-The dashboard will open in your browser.
 
 ## Key Learnings
 
