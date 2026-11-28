@@ -1,0 +1,9 @@
+Metric,Value
+Total Minute Records,2075259.0
+Total Hourly Records,34589.0
+Average Hourly Demand (kW),1.0917275550574597
+Maximum Hourly Demand (kW),6.560533333333334
+Minimum Hourly Demand (kW),0.12400000000000001
+Peak Demand Hour,20.0
+Off-Peak Demand Hour,4.0
+Missing Hourly Demand Values,421.0

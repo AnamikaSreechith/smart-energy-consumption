@@ -1,0 +1,12 @@
+Metric,Value
+Original Hourly Records,34589
+Final Modelling Records,31631
+Total Features,18
+Training Records,25304
+Testing Records,6327
+Training Percentage,80
+Testing Percentage,20
+Target Variable,target
+Lag Features,4
+Rolling Features,2
+Minimum Valid Minutes,45
